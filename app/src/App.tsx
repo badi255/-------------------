@@ -7,6 +7,7 @@ import { AboutSection } from './sections/AboutSection';
 import { ServicesSection } from './sections/ServicesSection';
 import { StatisticsSection } from './sections/StatisticsSection';
 import { TourismSection } from './sections/TourismSection';
+import { ContactSection } from './sections/ContactSection';
 import { Footer } from './sections/Footer';
 import { Toaster } from '@/components/ui/sonner';
 
@@ -43,6 +44,7 @@ function App() {
         <ServicesSection />
         <StatisticsSection />
         <TourismSection />
+        <ContactSection />
       </main>
       <Footer />
       <Toaster position="top-center" />
